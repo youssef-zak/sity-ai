@@ -1,0 +1,64 @@
+body {
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+}
+
+.chat-widget {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    width: 360px;
+    max-width: calc(100% - 32px);
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 15px 45px rgba(30, 64, 175, 0.25);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    padding: 1rem;
+}
+
+.chat-body {
+    padding: 1rem;
+    max-height: 320px;
+    overflow-y: auto;
+    background: #f5f7fb;
+}
+
+.message {
+    margin-bottom: 0.75rem;
+    display: flex;
+}
+
+.message.bot {
+    justify-content: flex-start;
+}
+
+.message.user {
+    justify-content: flex-end;
+}
+
+.bubble {
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    max-width: 80%;
+    line-height: 1.6;
+}
+
+.message.bot .bubble {
+    background: #fff;
+    border: 1px solid #d9e2ec;
+}
+
+.message.user .bubble {
+    background: #2563eb;
+    color: #fff;
+}
+
+.chat-footer {
+    padding: 0.75rem;
+    border-top: 1px solid #e5e7eb;
+    background: #fff;
+}
